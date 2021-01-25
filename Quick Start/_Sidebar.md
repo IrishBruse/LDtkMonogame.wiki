@@ -1,5 +1,5 @@
 #### [Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
 ---
 
-## [Api](https://github.com/IrishBruse/LDtkMonogame/wiki/Api)
+## [Quick Start](https://github.com/IrishBruse/LDtkMonogame/wiki/QuickStart)
 * [Project](https://github.com/IrishBruse/LDtkMonogame/wiki/Project)
