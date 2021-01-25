@@ -1,4 +1,5 @@
 #### [Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
+---
 
 ## [Quick Start](https://github.com/IrishBruse/LDtkMonogame/wiki/QuickStart)
-## [Api](https://github.com/IrishBruse/LDtkMonogame/wiki/Install)
+* [Nuget-Package](https://github.com/IrishBruse/LDtkMonogame/wiki/Nuget-Package)
