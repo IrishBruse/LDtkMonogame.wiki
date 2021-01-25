@@ -3,4 +3,4 @@
 Wiki
 ---
 
-► [Install](https://github.com/IrishBruse/LDtkMonogame/wiki/Install)
+[► Install](https://github.com/IrishBruse/LDtkMonogame/wiki/Install)
