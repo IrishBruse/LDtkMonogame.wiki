@@ -1,6 +1,5 @@
-[Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
-
-Wiki
+####[Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
 ---
 
-▼ [Install](https://github.com/IrishBruse/LDtkMonogame/wiki/Install)
+##[Quick Start](https://github.com/IrishBruse/LDtkMonogame/wiki/QuickStart)
+##[Api](https://github.com/IrishBruse/LDtkMonogame/wiki/Install)
