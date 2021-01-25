@@ -1,4 +1,4 @@
-#### [Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
+### [Home](https://github.com/IrishBruse/LDtkMonogame/wiki/Home)
 ---
 
 ## [Quick Start](https://github.com/IrishBruse/LDtkMonogame/wiki/QuickStart)
