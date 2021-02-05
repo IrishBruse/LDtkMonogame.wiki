@@ -4,4 +4,6 @@
 # **[Quick Start](https://github.com/IrishBruse/LDtkMonogame/wiki/QuickStart)**
 
 # **[Api](https://github.com/IrishBruse/LDtkMonogame/wiki/Api)**
-* [Project](https://github.com/IrishBruse/LDtkMonogame/wiki/Project)
+* [World](https://github.com/IrishBruse/LDtkMonogame/wiki/World)
+* [Level](https://github.com/IrishBruse/LDtkMonogame/wiki/Level)
+* [Entity](https://github.com/IrishBruse/LDtkMonogame/wiki/Entity)
